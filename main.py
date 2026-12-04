@@ -15,7 +15,7 @@ for q in range(32):
  if f==0 or f==7:m-=1
  if r==0:m+=8 if f in(2,6) else 4 if f==4 else 0
  P[q]=m;c=min(f,7-f)+min(r,7-r);K[q]=3*c-6
-M=100000;L=6000;Y=(15<<28,15);D=[0];B=[0];T={};I=[[0,0]for _ in range(130)];H=[0]*2048
+M=100000;L=10000;Y=(15<<28,15);D=[0];B=[0];T={};I=[[0,0]for _ in range(130)];H=[0]*2048
 def q(n):return (int(n[1])-1)*4+(ord(n[0])-97)//2
 def V(b,w,k,s):
  m=p=0;x=b
